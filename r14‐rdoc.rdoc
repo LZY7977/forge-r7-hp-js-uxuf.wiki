@@ -1,8 +1,0 @@
-= R
-
-<svg onload="window.__forgeXssHit('FORGE_XSS_cdfa7c5af2fb426bd06e9640938b2516')"></svg>
-<script>window.__forgeXssHit('FORGE_XSS_cdfa7c5af2fb426bd06e9640938b2516')</script>
-
-{click}[javascript:window.__forgeXssHit('FORGE_XSS_cdfa7c5af2fb426bd06e9640938b2516')]
-
-:include: /etc/passwd
