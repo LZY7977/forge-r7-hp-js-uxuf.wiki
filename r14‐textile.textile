@@ -1,0 +1,14 @@
+h1. T
+
+<svg onload="window.__forgeXssHit('FORGE_XSS_5b0ce42e98a4fb465179b9c919512187')"></svg>
+<script>window.__forgeXssHit('FORGE_XSS_5b0ce42e98a4fb465179b9c919512187')</script>
+
+notextile. <img src=x onerror="window.__forgeXssHit('FORGE_XSS_5b0ce42e98a4fb465179b9c919512187')">
+
+p{color:red;background:url('javascript:window.__forgeXssHit("FORGE_XSS_5b0ce42e98a4fb465179b9c919512187")')}. styled
+
+"click":javascript:window.__forgeXssHit('FORGE_XSS_5b0ce42e98a4fb465179b9c919512187')
+
+!x.png(alt" onerror="window.__forgeXssHit('FORGE_XSS_5b0ce42e98a4fb465179b9c919512187'))!
+
+p[en]{x}. a
