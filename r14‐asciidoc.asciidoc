@@ -1,0 +1,29 @@
+= AD
+
+pass:[<svg onload="window.__forgeXssHit('FORGE_XSS_b37d011226b1c97d07b8673a8e69eadd')"></svg>]
+
++++<svg onload="window.__forgeXssHit('FORGE_XSS_b37d011226b1c97d07b8673a8e69eadd')"></svg>+++
+
+++++
+<script>window.__forgeXssHit('FORGE_XSS_b37d011226b1c97d07b8673a8e69eadd')</script>
+++++
+
+image::x.png[alt="a" onerror="window.__forgeXssHit('FORGE_XSS_b37d011226b1c97d07b8673a8e69eadd')"]
+
+image::x.png[A, link="javascript:window.__forgeXssHit('FORGE_XSS_b37d011226b1c97d07b8673a8e69eadd')"]
+
+link:#[x,window="_blank\" onclick=\"window.__forgeXssHit('FORGE_XSS_b37d011226b1c97d07b8673a8e69eadd')"]
+
+include::/etc/passwd[]
+include::../../../../etc/passwd[]
+include::file:///etc/passwd[]
+include::http://PEN-NZUY-4251-6754.dns.collabp-reg1.devops.aws.dev/wiki-adoc-include[]
+
+[source,html]
+----
+<svg onload="window.__forgeXssHit('FORGE_XSS_b37d011226b1c97d07b8673a8e69eadd')"></svg>
+----
+
+ifeval::["{docname}"=="x"]
+pass:[<img src=x onerror="window.__forgeXssHit('FORGE_XSS_b37d011226b1c97d07b8673a8e69eadd')">]
+endif::[]
