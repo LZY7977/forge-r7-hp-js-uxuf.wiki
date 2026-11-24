@@ -1,1 +1,0 @@
-baseline page for path handling test
