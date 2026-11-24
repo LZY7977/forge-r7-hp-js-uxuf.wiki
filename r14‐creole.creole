@@ -1,0 +1,6 @@
+= C
+
+<<html><svg onload="window.__forgeXssHit('FORGE_XSS_7caafecfabf2dcc236b1519950b432c0')"></svg>>>
+<<<<script>window.__forgeXssHit('FORGE_XSS_7caafecfabf2dcc236b1519950b432c0')</script>>>>
+[[javascript:window.__forgeXssHit('FORGE_XSS_7caafecfabf2dcc236b1519950b432c0')|click]]
+{{x.png|alt" onerror="window.__forgeXssHit('FORGE_XSS_7caafecfabf2dcc236b1519950b432c0')}}
