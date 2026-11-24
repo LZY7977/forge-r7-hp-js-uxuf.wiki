@@ -1,0 +1,16 @@
+* O
+
+#+BEGIN_HTML
+<svg onload="window.__forgeXssHit('FORGE_XSS_d9e3454148a17b3aae64cb61eddd5f35')"></svg>
+#+END_HTML
+
+#+BEGIN_EXPORT html
+<script>window.__forgeXssHit('FORGE_XSS_d9e3454148a17b3aae64cb61eddd5f35')</script>
+#+END_EXPORT
+
+#+INCLUDE: "/etc/passwd"
+#+INCLUDE: "../../../../etc/passwd" src html
+
+[[javascript:window.__forgeXssHit('FORGE_XSS_d9e3454148a17b3aae64cb61eddd5f35')][click]]
+#+ATTR_HTML: :onload window.__forgeXssHit('FORGE_XSS_d9e3454148a17b3aae64cb61eddd5f35')
+[[x.png]]
