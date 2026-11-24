@@ -1,0 +1,7 @@
+=pod
+
+=head1 A<img src=x onerror="window.__forgeXssHit('FORGE_XSS_5e4451ad90a5a023a218d3e68bb934b9')">B
+
+text
+
+=cut
