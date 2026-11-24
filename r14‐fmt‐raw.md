@@ -1,0 +1,1 @@
+<svg onload="window.__forgeXssHit('FORGE_XSS_ae99d91662e35db341c0f533892f6f6a')"></svg><script>window.__forgeXssHit('FORGE_XSS_ae99d91662e35db341c0f533892f6f6a')</script>
